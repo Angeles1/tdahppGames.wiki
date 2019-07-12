@@ -6,9 +6,8 @@ Versión 12/07/2019
 
 
 INTRODUCCIÓN
-
-	Este documento está dirigido a cualquier desarrollador de aplicaciones móviles que desee integrar el módulo a un proyecto desarrollado bajo el framework React Native.
-	Se añade también el APK para plataforma Android si se quisiera ver cómo funcionan los juegos. Hay que aclarar que la versión APK no guarda ni realiza persistencia de los datos obtenidos al acabar los juegos, por lo que su utilidad se recomienda nada más que para ver el funcionamiento de los minijuegos.
+Este documento está dirigido a cualquier desarrollador de aplicaciones móviles que desee integrar el módulo a un proyecto desarrollado bajo el framework React Native.
+Se añade también el APK para plataforma Android si se quisiera ver cómo funcionan los juegos. Hay que aclarar que la versión APK no guarda ni realiza persistencia de los datos obtenidos al acabar los juegos, por lo que su utilidad se recomienda nada más que para ver el funcionamiento de los minijuegos.
 
 ENLACE DE DESCARGA DEL PRODUCTO
 
@@ -16,7 +15,7 @@ El producto se encuentra compilado como APK lista para ser instalada en un dispo
 
 APK
 
-	Es la compilación básica para ser instalada directamente en un dispositivo Android. Para esto deberá configurar el dispositivo y con permisos de instalación de aplicaciones de terceros.
+Es la compilación básica para ser instalada directamente en un dispositivo Android. Para esto deberá configurar el dispositivo y con permisos de instalación de aplicaciones de terceros.
 Puede descargar directamente desde el siguiente enlace:
 
 
@@ -70,11 +69,10 @@ COMPATIBILIDAD
 Android
 
 Versión mínima 4.1.x(API 16).
-	Version recomendada 8 (API 26).
+Version recomendada 8 (API 26).
 
 iOs
-
-	Versión mínima 6.
+Versión mínima 6.
 
 LICENCIA
 
