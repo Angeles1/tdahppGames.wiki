@@ -85,6 +85,6 @@ Licencia creativecommons: https://creativecommons.org/licenses/by-nc-sa/4.0/deed
 
 CONTACTO Y REPORTES
 
-Para cualquier duda o sugerencia puede contactar con la desarrolladora de este producto vía correo electrónico. angeles.fuent.exp@gmail.com 
+Para cualquier duda o sugerencia puede contactar con la desarrolladora de este producto vía correo electrónico.
 
 
